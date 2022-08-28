@@ -1,8 +1,6 @@
-## Allgemeine Informationen
+#### Postman
 
-#### Github
-
-[Postman Dokumentation und Beispiele](https://documenter.getpostman.com/view/20621332/Uz59MyeK)
+[Dokumentation und Beispiele](https://documenter.getpostman.com/view/20621332/Uz59MyeK)
 
 #### Token
 
