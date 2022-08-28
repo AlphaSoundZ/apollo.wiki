@@ -1,5 +1,6 @@
 ## Allgemeine Informationen
 
+[Postman Dokumentation und Beispiele](https://documenter.getpostman.com/view/20621332/Uz59MyeK)
 
 #### Token
 
